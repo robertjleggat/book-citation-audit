@@ -6,6 +6,15 @@ For each claim in the book it finds the cited paper, reads as much of it as is o
 available, and reports the study type, sample, what was actually done, and whether the
 claim goes beyond it. Output is a filterable `report.html` and a `report.csv`.
 
+## Setup
+
+Developed on Python 3.12.
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+```
+
 ## Run it
 
 ```bash
@@ -79,3 +88,7 @@ plan's usage. With `ANTHROPIC_API_KEY` set, calls go through the Anthropic API i
 
 `tests/make_fixture.py` builds a small invented book citing real papers with known answers,
 for an end-to-end run.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
